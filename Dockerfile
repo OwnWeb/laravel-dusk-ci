@@ -45,6 +45,7 @@ RUN apt-get update && apt-get install -yq --fix-missing \
   php8.5-mbstring \
   php8.5-mysql \
   php8.5-odbc \
+  php8.5-pcov \
   php8.5-pgsql \
   php8.5-phpdbg \
   php8.5-pspell \
